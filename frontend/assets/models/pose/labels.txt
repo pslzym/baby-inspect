@@ -1,0 +1,4 @@
+0 normal
+1 prone
+2 rollover
+3 danger

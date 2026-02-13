@@ -1,0 +1,4 @@
+0 sleeping
+1 awake
+2 kicking_blanket
+3 breathing_abnormal

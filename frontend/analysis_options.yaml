@@ -1,0 +1,18 @@
+# Flutter分析器配置
+analyzer:
+  exclude:
+    - build/**
+    - ios/**
+    - android/**
+
+# 依赖声明
+dependency_overrides:
+  meta: ^1.10.0
+
+# 网络配置
+network:
+  policies:
+    - domain: localhost
+      policy: allow
+    - domain: 127.0.0.1
+      policy: allow
